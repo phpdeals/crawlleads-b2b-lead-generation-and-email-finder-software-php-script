@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phpdeals.github.io/crawlleads-b2b-lead-generation-and-email-finder-software-php-script/sitemap.xml
